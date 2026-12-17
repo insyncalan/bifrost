@@ -14,9 +14,16 @@ The folders below are the planned layout. They are kept locally for now and are 
 
 | Folder | Holds |
 |---|---|
-| `distributed/` | What is installed on hosts: `skills/`, `memory/`, `hooks/`, `host-mcp/` (thin host MCP server), `install-kits/` (one per role) |
-| `development/` | How Bifrost is built: `tests/` and `tooling/` |
-| `docs/` | Official deployment documents only |
+| `distributed/` | What is installed on hosts |
+| `distributed/docs/` | Official deployment documents |
+| `distributed/skills/` | One skill per role |
+| `distributed/memory/` | Core memories every role and worker follows |
+| `distributed/hooks/` | Hooks and how they operate |
+| `distributed/host-mcp/` | Thin host MCP server |
+| `distributed/install-kits/` | One install kit per role |
+| `development/` | How Bifrost is built |
+| `development/tests/` | Tests |
+| `development/tooling/` | Build and maintenance tooling |
 
 Flow, in order:
 1. Backlog
